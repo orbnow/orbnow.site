@@ -17,30 +17,32 @@
     <header class="hero">
       <p class="eyebrow">Privacy Policy</p>
       <h1>Orbnow</h1>
-      <p class="tagline">Android version coming soon.</p>
     </header>
 
     <section class="card" aria-labelledby="policy-title">
       <div class="section-heading">
         <h2 id="policy-title">Privacy Policy</h2>
-        <p class="updated">Last updated: August 10, 2026</p>
+        <p class="updated">Last updated: December 3, 2026</p>
       </div>
 
       <article class="policy-block">
         <h4>Introduction</h4>
         <p>
           Orbnow (“the App”) is a service for briefly sharing the “now” of places and the world.<br>
-          We respect user privacy and handle information only as needed to provide the service.
+          We respect user privacy and handle information only as needed to provide the service.<br>
+          The App does not require an email address, phone number, or password.
         </p>
 
         <h4>Information We May Handle</h4>
         <p>The App may collect or handle the following information:</p>
         <ul>
-          <li>Posted videos</li>
-          <li>Text attached to posts</li>
+          <li>Posted videos (recorded without sound)</li>
+          <li>Titles attached to posts</li>
           <li>Location-related information for posts</li>
-          <li>Messages you send in chats</li>
-          <li>Profile information (nickname, profile image)</li>
+          <li>Profile photo and User ID</li>
+          <li>Messages you send in chats, and the hearts you send</li>
+          <li>Records of the posts you view</li>
+          <li>Your device’s language and notification token</li>
           <li>Identifying information necessary for abuse prevention and safety</li>
           <li>Technical information necessary for app operation and improvement</li>
           <li>Content you send as feedback (optional; may include screenshots)</li>
@@ -49,16 +51,26 @@
         <h4>About Location Information</h4>
         <p>
           The App uses location information to show posts and nearby content.<br>
-          If location blur is enabled, posted locations are snapped to a broader area and then displayed with an additional randomized offset within a limited range.
+          Before a post is sent, your device always shifts its location by about 0.1–0.3 km, so your exact location is not sent to our servers with the post. Posts made from the same spot are shifted to the same place, so posting there again does not reveal it.<br>
+          Your post’s coordinates are not kept after it leaves Earth. Only a title you add yourself stays with the post on your page and can be seen by other users.<br>
+          The time of your weekly sunset notification is calculated on your device.
         </p>
 
-        <h4>Faith Community (optional)</h4>
         <p>
-          The Faith Community feature is optional and off by default. It is turned on only when you actively agree on a dedicated consent screen.<br>
-          If you turn it on, the faith (religious affiliation) you select is treated as sensitive information and is stored based on your explicit consent.<br>
-          It is used to show you posts from people who selected the same faith and, at the same time, to make your posts visible to those people. This works in both directions.<br>
-          Your selected faith is never shown on your profile to others.<br>
-          You can change or clear it at any time. Clearing it stops this handling.
+          Some versions of the App store the country and region (such as a state or prefecture) where you last opened the App with your profile, and send your country and time zone for notifications. Newer versions do neither. Coordinates are not stored there.
+        </p>
+
+        <h4>Viewing Posts</h4>
+        <p>
+          When you view someone’s post, a record is kept with that post, and its owner may see your profile photo. It is deleted after the post leaves Earth.
+        </p>
+
+        <h4>Chats and Hearts</h4>
+        <p>
+          While a post is on Earth, anyone can chat under it. Your messages and profile photo can be seen by everyone viewing the post. Only the post’s owner and people who have sent a message in that chat can open your page from it.<br>
+          When the post leaves Earth, its chat is deleted. Messages sent to a post, and replies to you, stay in the recipient’s Reactions while that post remains on their page.<br>
+          When you send a message or a heart, the person who receives it can see your User ID in their Reactions.<br>
+          You can report a message, which removes it from your screen, and block its sender.
         </p>
 
         <h4>Purpose of Use</h4>
@@ -66,23 +78,38 @@
         <ul>
           <li>Displaying posts</li>
           <li>Showing posts on the map and globe</li>
+          <li>Letting users chat and send hearts</li>
+          <li>Sending notifications you have allowed</li>
           <li>Providing and improving app functions</li>
           <li>Investigating bugs and maintaining safety</li>
         </ul>
 
         <h4>Translation and External Services</h4>
         <p>
-          When you use the translation feature, information needed for translation, such as post text and the target language, may be sent through Firebase Functions to an external AI translation service (OpenAI API).<br>
+          Chat messages and post titles are translated automatically into each viewer’s language. To do this, the text and the target language are sent through Firebase Functions to an external AI service (OpenAI API).<br>
           The OpenAI API key is not stored in the App and is managed on the server side.<br>
-          Translation results may be stored as needed to avoid translating the same content repeatedly.
+          Translations are stored with the post so the same text isn’t translated twice, and are deleted when the post leaves Earth.
+        </p>
+
+        <p>
+          The App uses Google Firebase for sign-in, data storage, and notifications. The App does not include advertising.
         </p>
 
         <h4>Retention Period</h4>
         <p>
-          Regular posts (including video, text, and location) are generally deleted automatically about one hour after posting.<br>
-          Posts saved to Memories are shown on Earth for about 12 hours, and their location information is retained during that time. Even after they leave Earth, the posts remain on your own profile until you delete them.<br>
-          Chat messages are retained for about 12 hours from the first message. They are extended when a message comes from a new post, but replies do not extend them.<br>
+          Posts are shown on Earth and the map for about an hour.<br>
+          Even after a post leaves Earth, its video and title remain on your page until you delete them, and can be seen by other users who open your page. If you lock your page in Settings, other users can no longer see them. If you choose “Don’t keep on your page” before posting, the post is deleted after about an hour.<br>
+          A post’s coordinates are retained only while the post is shown on Earth.<br>
+          A post’s chat is deleted when the post leaves Earth. Messages kept in someone’s Reactions are deleted when the post they were sent to is deleted.<br>
+          Records kept for safety, such as reports, may be retained even after the content they relate to has been deleted.<br>
           In some cases, deletion may be delayed briefly for technical reasons.
+        </p>
+
+        <h4>Deleting Your Account</h4>
+        <p>
+          You can delete your account and data at any time from the settings screen in the App.<br>
+          Deleting removes all your posts, the hearts and messages you received, your profile photo, and your User ID. The hearts and messages you sent are no longer shown to others. This cannot be undone.<br>
+          Safety records, such as reports, may be retained after deletion.
         </p>
 
         <h4>Sharing with Third Parties</h4>
@@ -98,7 +125,7 @@
 
         <h4>Use by Minors</h4>
         <p>
-          Minors should use the App with the consent of a parent or guardian where appropriate.
+          The App is intended for people aged 18 or older. If you are under 18, please do not use the App.
         </p>
 
         <h4>Changes to This Policy</h4>
