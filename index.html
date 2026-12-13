@@ -22,7 +22,7 @@
     <section class="card" aria-labelledby="policy-title">
       <div class="section-heading">
         <h2 id="policy-title">Privacy Policy</h2>
-        <p class="updated">Last updated: December 3, 2026</p>
+        <p class="updated">Last updated: December 13, 2026</p>
       </div>
 
       <article class="policy-block">
@@ -36,12 +36,10 @@
         <h4>Information We May Handle</h4>
         <p>The App may collect or handle the following information:</p>
         <ul>
-          <li>Posted videos (recorded without sound)</li>
+          <li>Posted photos (and, for posts made with earlier versions, videos recorded without sound)</li>
           <li>Titles attached to posts</li>
           <li>Location-related information for posts</li>
           <li>Profile photo and User ID</li>
-          <li>Messages you send in chats, and the hearts you send</li>
-          <li>Records of the posts you view</li>
           <li>Your device’s language and notification token</li>
           <li>Identifying information necessary for abuse prevention and safety</li>
           <li>Technical information necessary for app operation and improvement</li>
@@ -52,7 +50,7 @@
         <p>
           The App uses location information to show posts and nearby content.<br>
           Before a post is sent, your device always shifts its location by about 0.1–0.3 km, so your exact location is not sent to our servers with the post. Posts made from the same spot are shifted to the same place, so posting there again does not reveal it.<br>
-          Your post’s coordinates are not kept after it leaves Earth. Only a title you add yourself stays with the post on your page and can be seen by other users.<br>
+          Your post’s coordinates are not kept after it leaves Earth. Only a title you add yourself stays with the post, and can be seen by the people who can open that post.<br>
           The time of your weekly sunset notification is calculated on your device.
         </p>
 
@@ -60,25 +58,11 @@
           Some versions of the App store the country and region (such as a state or prefecture) where you last opened the App with your profile, and send your country and time zone for notifications. Newer versions do neither. Coordinates are not stored there.
         </p>
 
-        <h4>Viewing Posts</h4>
-        <p>
-          When you view someone’s post, a record is kept with that post, and its owner may see your profile photo. It is deleted after the post leaves Earth.
-        </p>
-
-        <h4>Chats and Hearts</h4>
-        <p>
-          While a post is on Earth, anyone can chat under it. Your messages and profile photo can be seen by everyone viewing the post. Only the post’s owner and people who have sent a message in that chat can open your page from it.<br>
-          When the post leaves Earth, its chat is deleted. Messages sent to a post, and replies to you, stay in the recipient’s Reactions while that post remains on their page.<br>
-          When you send a message or a heart, the person who receives it can see your User ID in their Reactions.<br>
-          You can report a message, which removes it from your screen, and block its sender.
-        </p>
-
         <h4>Purpose of Use</h4>
         <p>We use collected information for the following purposes:</p>
         <ul>
           <li>Displaying posts</li>
           <li>Showing posts on the map and globe</li>
-          <li>Letting users chat and send hearts</li>
           <li>Sending notifications you have allowed</li>
           <li>Providing and improving app functions</li>
           <li>Investigating bugs and maintaining safety</li>
@@ -86,7 +70,7 @@
 
         <h4>Translation and External Services</h4>
         <p>
-          Chat messages and post titles are translated automatically into each viewer’s language. To do this, the text and the target language are sent through Firebase Functions to an external AI service (OpenAI API).<br>
+          Post titles are translated automatically into each viewer’s language. To do this, the text and the target language are sent through Firebase Functions to an external AI translation service (OpenAI API).<br>
           The OpenAI API key is not stored in the App and is managed on the server side.<br>
           Translations are stored with the post so the same text isn’t translated twice, and are deleted when the post leaves Earth.
         </p>
@@ -97,10 +81,11 @@
 
         <h4>Retention Period</h4>
         <p>
-          Posts are shown on Earth and the map for about an hour.<br>
-          Even after a post leaves Earth, its video and title remain on your page until you delete them, and can be seen by other users who open your page. If you lock your page in Settings, other users can no longer see them. If you choose “Don’t keep on your page” before posting, the post is deleted after about an hour.<br>
-          A post’s coordinates are retained only while the post is shown on Earth.<br>
-          A post’s chat is deleted when the post leaves Earth. Messages kept in someone’s Reactions are deleted when the post they were sent to is deleted.<br>
+          Posts are shown on Earth and the map for about an hour, after which they are no longer visible to other users.<br>
+          While a post is shown, your profile photo appears with it and can be seen by other users. Your User ID is not shown to other users.<br>
+          Even after a post leaves Earth, its photo and text remain in your archive until you delete them. Only you can see your archive.<br>
+          A post’s coordinates are retained only while the post is shown on Earth. Any title you add yourself remains with the post until you delete it.<br>
+          You can view and delete the posts that remain at any time from Posts in Settings. Deletion cannot be undone. If the post is still shown on Earth, it is deleted at the same time.<br>
           Records kept for safety, such as reports, may be retained even after the content they relate to has been deleted.<br>
           In some cases, deletion may be delayed briefly for technical reasons.
         </p>
@@ -108,8 +93,13 @@
         <h4>Deleting Your Account</h4>
         <p>
           You can delete your account and data at any time from the settings screen in the App.<br>
-          Deleting removes all your posts, the hearts and messages you received, your profile photo, and your User ID. The hearts and messages you sent are no longer shown to others. This cannot be undone.<br>
+          Deleting removes all your posts, your profile photo, and your User ID. This cannot be undone.<br>
           Safety records, such as reports, may be retained after deletion.
+        </p>
+
+        <h4>Earlier Versions</h4>
+        <p>
+          Versions of the App before 2.7 let users chat and send hearts under posts, and kept a record of the posts you viewed. Messages and hearts sent in those versions are kept with the post they were sent to and are deleted when that post is deleted. Deleting your account removes the ones you received, and the ones you sent are no longer shown to others.
         </p>
 
         <h4>Sharing with Third Parties</h4>
